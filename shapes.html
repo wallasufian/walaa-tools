@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الرسوم البيانيه | Digital Math</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>📐 Digital Math</h2>
+
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="operations.html">العمليات الحسابية</a></li>
+            <li><a href="shapes.html" class="active">الرسوم البيانيه</a></li>
+            <li><a href="angels.html">الزوايا</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>رسم الأشكال الهندسية</h1>
+
+        <p>
+            أدخل أبعاد الشكل بالسنتيمتر ثم اضغط على زر الرسم ليظهر الشكل داخل لوحة الرسم.
+        </p>
+
+    </section>
+
+    <section class="calculator">
+
+        <div class="card">
+
+            <!-- Rectangle -->
+
+            <h2>🟦 المستطيل</h2>
+
+            <input type="number" id="w" placeholder="الطول (سم)" min="1">
+
+            <input type="number" id="h" placeholder="العرض (سم)" min="1">
+
+            <button class="check-btn" onclick="drawRect()">
+                🟦 رسم المستطيل
+            </button>
+
+            <hr>
+
+            <!-- Square -->
+
+            <h2>⬜ المربع</h2>
+
+            <input type="number" id="s" placeholder="طول الضلع (سم)" min="1">
+
+            <button class="check-btn" onclick="drawSquare()">
+                ⬜ رسم المربع
+            </button>
+
+            <hr>
+
+            <!-- Circle -->
+
+            <h2>⭕ الدائرة</h2>
+
+            <input type="number" id="r" placeholder="نصف القطر (سم)" min="1">
+
+            <button class="check-btn" onclick="drawCircle()">
+                ⭕ رسم الدائرة
+            </button>
+
+            <hr>
+
+            <!-- Triangle -->
+
+            <h2>🔺 المثلث</h2>
+
+            <input type="number" id="b" placeholder="طول القاعدة (سم)" min="1">
+
+            <input type="number" id="triangleHeight" placeholder="الارتفاع (سم)" min="1">
+
+            <button class="check-btn" onclick="drawTriangle()">
+                🔺 رسم المثلث
+            </button>
+
+            <hr>
+
+            <!-- Clear Canvas -->
+
+            <button class="check-btn" onclick="clearCanvas()">
+                🗑️ مسح لوحة الرسم
+            </button>
+
+            <!-- Canvas -->
+
+            <div class="canvas-box">
+
+                <canvas id="c" width="1200" height="800">
+                    متصفحك لا يدعم Canvas.
+                </canvas>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

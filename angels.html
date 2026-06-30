@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>أنواع الزوايا</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>📐 Digital Math</h2>
+
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="operations.html"> العمليات الحسابية</a></li>
+            <li><a href="shapes.html">الرسوم البيانيه</a></li>
+            <li><a href="angles.html" class="active">الزوايا</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>تحديد نوع الزاوية</h1>
+
+        <p>
+
+            أدخل قيمة الزاوية بالدرجات، وسيتم تحديد نوعها تلقائياً.
+
+        </p>
+
+    </section>
+
+    <div class="calculator">
+
+        <div class="card">
+
+            <h2>أدخل قيمة الزاوية</h2>
+
+            <input type="number" id="angle" placeholder="مثال: 45">
+
+            <button class="check-btn" onclick="angleType()">
+
+                🔍 فحص الزاوية
+
+            </button>
+
+            <div class="result-box">
+
+                <h3>نوع الزاوية</h3>
+
+                <span id="atype">---</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

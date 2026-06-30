@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفيديوهات والصور التعليمية</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img,
+        .card video {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .hero h1 {
+            color: #0077b6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>💻 الأدوات الرقمية</h2>
+
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="tools.html">الأدوات</a></li>
+            <li><a href="math.html">تعلم الرياضيات</a></li>
+            <li><a href="videos.html" class="active">الفيديوهات التعليمية</a></li>
+            <li><a href="about.html">عن المشروع</a></li>
+            <li><a href="contact.html">تواصل</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>🎥 معرض الأدوات الرقمية والوسائط التعليمية</h1>
+
+        <p>
+            تتضمن هذه الصفحة مجموعة من الصور والفيديوهات التعليمية التي تم إعدادها باستخدام أدوات الذكاء الاصطناعي
+            والأدوات الرقمية المختلفة، بهدف دعم عملية التعلم بطريقة تفاعلية ومبتكرة.
+        </p>
+    </section>
+
+    <div class="cards">
+
+        <!-- 1 -->
+        <div class="card">
+            <img src="images/1d24ab77-9b4e-414e-b535-f89be74a1238.jpg" class="video-image" alt="أسماء الحيوانات">
+
+            <h3>🐶 تعلم أسماء الحيوانات باللغة الإنجليزية</h3>
+
+            <p>
+                تم إنشاء هذه الصورة باستخدام الذكاء الاصطناعي لتعليم الأطفال أسماء الحيوانات باللغة الإنجليزية بطريقة
+                ممتعة وسهلة.
+            </p>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <img src="images/33e5dd23-f6e5-4c17-8b06-c12a2e26c61f.jpg" class="video-image" alt="أفراد العائلة">
+
+            <h3>👨‍👩‍👧 أفراد العائلة باللغة الإنجليزية</h3>
+
+            <p>
+                صورة تعليمية تم إنشاؤها بالذكاء الاصطناعي لتعليم أفراد العائلة باللغة الإنجليزية مع صور توضيحية تساعد
+                على الحفظ.
+            </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <img src="images/a90d329a-8c39-49ed-81d6-97a949a83950.jpg" class="video-image" alt="Mind Map">
+
+            <h3>🧠 الخريطة الذهنية (Mind Map)</h3>
+
+            <p>
+                تم إنشاء هذه الخريطة الذهنية باستخدام Lovable لتنظيم الأفكار وربط المعلومات بطريقة سهلة وواضحة.
+            </p>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <img src="images/dd8d37a8-93ad-414e-827f-b96d4503c977.jpg" class="video-image" alt="الفصول الأربعة">
+
+            <h3>🌸 الفصول الأربعة</h3>
+
+            <p>
+                صورة تعليمية أنشأها ChatGPT لشرح الفصول الأربعة باللغة الإنجليزية بطريقة جذابة للأطفال.
+            </p>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <h3>🤖 فيديو باللغة الإنجليزية باستخدام الذكاء الاصطناعي</h3>
+
+            <p>
+                فيديو تعليمي تم إنتاجه بالاعتماد على أدوات الذكاء الاصطناعي لتقديم محتوى باللغة الإنجليزية بصورة
+                تفاعلية.
+            </p>
+
+            <video controls>
+                <source src="videos/29960ecd-3fcd-4d44-8e2d-21c5ca9e6dda.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <h3>😊 تعلم المشاعر باللغة الإنجليزية</h3>
+
+            <p>
+                فيديو لمحادثة بين طفلين لتعليم المشاعر باللغة الإنجليزية، تم إنشاؤه بالاستفادة من الذكاء الاصطناعي
+                ومقاطع من YouTube.
+            </p>
+
+            <video controls>
+                <source src="videos/3c42cc27-46d1-4c14-8ad2-44155645e772.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <h3>⚔️ صلاح الدين الأيوبي</h3>
+
+            <p>
+                فيديو تعليمي عن صلاح الدين الأيوبي تم إنتاجه باستخدام أداة بوتون لعرض المعلومات بطريقة حديثة.
+            </p>
+
+            <video controls>
+                <source src="videos/46ed8686-ab5f-4a09-aa31-06f66a92dbe7.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <h3>💡 كيفية استخدام Lovable</h3>
+
+            <p>
+                يوضح هذا الفيديو كيفية استخدام منصة Lovable لإنشاء خرائط ذهنية ومشاريع بطريقة سهلة.
+            </p>
+
+            <video controls>
+                <source src="videos/510c3bcc-a611-4e37-88db-8242a9445cc5.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 9 -->
+        <div class="card">
+            <h3>🎵 أغنية باللغة الإنجليزية</h3>
+
+            <p>
+                أغنية تعليمية باللغة الإنجليزية تم إعدادها بمساعدة الذكاء الاصطناعي وYouTube لتسهيل تعلم المفردات.
+            </p>
+
+            <video controls>
+                <source src="videos/5ea49cf9-8756-4d69-9518-975ed02fc2e6.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 10 -->
+        <div class="card">
+            <h3>🔍 كيفية استخدام Perplexity</h3>
+
+            <p>
+                يشرح الفيديو طريقة استخدام Perplexity للبحث والحصول على معلومات دقيقة مع عرض المصادر.
+            </p>
+
+            <video controls>
+                <source src="videos/f5fc34de-0257-42ef-a139-e4ea3dde99b2.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 11 -->
+        <div class="card">
+            <h3>😀 تعلم المشاعر باللغة الإنجليزية</h3>
+
+            <p>
+                فيديو آخر لمحادثة تعليمية بين طفلين يساعد الأطفال على تعلم المشاعر والمحادثة باللغة الإنجليزية.
+            </p>
+
+            <video controls>
+                <source src="videos/fa442159-373d-4593-99fa-3d2a2ddf56cd.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 12 -->
+        <div class="card">
+            <h3>💬 كيفية استخدام ChatGPT</h3>
+
+            <p>
+                يوضح الفيديو طريقة استخدام ChatGPT للاستفادة منه في التعلم والإجابة عن الأسئلة وإنشاء المحتوى.
+            </p>
+
+            <video controls>
+                <source src="videos/fa890bf1-9c4b-4639-8223-a5ba9b79d525.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+</body>
+
+</html>
